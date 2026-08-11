@@ -1,0 +1,16 @@
+{
+    "name": "HD Smart Camera",
+    "short_name": "Smart Camera",
+    "description": "HD Camera, Photo, Document Scanner and QR/Barcode Scanner",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#050505",
+    "theme_color": "#0b0b0b",
+    "lang": "hi-IN",
+    "categories": [
+        "photo",
+        "utilities"
+    ]
+}
